@@ -201,13 +201,6 @@ running in **OpenCode**). The owner of this GitHub account did not write the
 code. They are only sharing the app with people who also had trouble finding a
 normal desktop equalizer.
 
-### Sukurta AI (lietuviškai)
-
-Šią programą suprojektavo ir parašė dirbtinio intelekto agentas (**DeepSeek
-V4.1 Flash**, veikiantis per **OpenCode**). Šios GitHub paskyros savininkas
-programos kodo nerašė. Jis tik dalijasi programa su žmonėmis, kuriems irgi buvo
-sunku rasti normalų desktop EQ.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
